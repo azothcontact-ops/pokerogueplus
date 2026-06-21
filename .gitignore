@@ -16,3 +16,5 @@ secret.key
 .vscode/
 
 /.vs
+.env
+beta.env
